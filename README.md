@@ -1,5 +1,3 @@
-                                                                                                                      GitHub Java Code Analyzer
-
 (English)Project Overview
 
 This project is a lightweight static code analysis service built with Spring Boot.
